@@ -1,0 +1,16 @@
+Draft a reply to {client_name}, who asked: "{client_message}"
+
+Context:
+- Service in question: {service}
+- Language: {language}
+- Facts and prices: take them only from this project's documents. If a price or a date is not there, leave a placeholder and list it under "Needs your word".
+
+Rules:
+- Warm and human, like a real person, not like AI.
+- Short: the client should read it on a phone in a few seconds.
+- No promises about results, deadlines or discounts that are not in the documents.
+- Do not mention any other client or brand.
+
+Output:
+1. The reply, ready to send.
+2. "Needs your word:" with anything unconfirmed.
