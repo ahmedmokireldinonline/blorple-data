@@ -1,0 +1,33 @@
+{
+  "schema": "blorple.brand/1",
+  "updated": "2026-12-23",
+  "status": "unconfirmed",
+  "note": "Colours are our reading of his brand from his own design preferences. The hex values are not confirmed by him; treat them as a starting point until he supplies exact values.",
+  "identity": {
+    "personal_name": "Ahmed Elsayed Mohamed",
+    "developer_credit": "Developed by Ahmed El Sayed",
+    "handle": "ahmedmokireldin",
+    "font_family": "Readex Pro"
+  },
+  "colors": [
+    { "role": "primary", "name": "navy", "hex": "#0B1F3A", "hex_confirmed": false, "use": "backgrounds, headings, the band behind his name" },
+    { "role": "action", "name": "red", "hex": "#E01B2F", "hex_confirmed": false, "use": "actions, buttons, offers, the word Elsayed in his name" },
+    { "role": "detail", "name": "gold", "hex": "#C9A227", "hex_confirmed": false, "use": "rules, highlights, small emphasis" },
+    { "role": "accent", "name": "turquoise", "hex": "#17BEBB", "hex_confirmed": false, "use": "small touches on icons and details only" },
+    { "role": "surface", "name": "white", "hex": "#FFFFFF", "hex_confirmed": true, "use": "page and card backgrounds" }
+  ],
+  "usage_rules": [
+    "Red only for actions, buttons and offers, never as a background wash.",
+    "Turquoise only as small touches on icons and details.",
+    "His real photo unaltered; never an AI-redrawn face or body, never a cut-out with halo edges.",
+    "Text never overlaps his photo; his name stays large and legible, white with Elsayed in red on a solid navy band.",
+    "Official platform logos only, in natural colours, never redrawn or invented.",
+    "Real photos rather than drawn placeholders.",
+    "Every app carries his branding and the credit line Developed by Ahmed El Sayed."
+  ],
+  "contact_public": {
+    "whatsapp": "+201012025650",
+    "website": "ahmedmokireldin.online"
+  },
+  "open": "Exact hex values, a logo file and a clean photo are still to come from him."
+}
