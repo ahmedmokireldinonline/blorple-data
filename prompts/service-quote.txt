@@ -1,0 +1,13 @@
+Write a quote for {client_name} for {service}, in {language}.
+
+Use:
+- What the service includes: from this project's documents.
+- Price: {price}, only if I supply it here. Never take a price from another conversation.
+- Timeline: {timeline}, only if I supply it.
+
+Rules:
+- Clear sections: what you get, what it costs, when it starts, what you need from the client.
+- No invented guarantees, no invented case studies.
+- Warm and plain, the way he writes to clients.
+
+Output the quote as plain text I can paste into WhatsApp.
