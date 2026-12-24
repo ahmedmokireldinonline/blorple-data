@@ -1,6 +1,6 @@
 ---
 version: "1.0"
-name: Ahmed Elsayed Mohamed — brand design system
+name: Ahmed Elsayed Mohamed, brand design system
 brand: Ahmed Elsayed Mohamed (ahmedmokireldin)
 scope: "Web pages, web apps, desktop and mobile app UIs, and in-chat creatives built for Ahmed's personal brand."
 description: "Ahmed's identity: a deep navy ground, white space, one red reserved for actions and offers, gold as a detail line, and turquoise only as a small touch. Readex Pro sets everything, Arabic first with a real right-to-left layout and a properly rewritten English version beside it. The system is flat and confident: navy bands, hairline rules, real photographs of him unaltered, official platform logos in their own colors, and motion that keeps a page alive without hiding the offer."
@@ -327,67 +327,67 @@ Space is what makes navy feel premium rather than heavy. A navy band is followed
 
 ### Buttons
 
-**`button-action`** — "اطلب الآن" / "Order now", "احجز استشارة" / "Book a consultation", the offer's call to action.
+**`button-action`**: "اطلب الآن" / "Order now", "احجز استشارة" / "Book a consultation", the offer's call to action.
 - `{colors.action}` fill, `{colors.on-action}` label in `{typography.body}` at weight 600, `{rounded.sm}`, padding 14px 28px, 48px tall.
 - Hover: `{colors.action-hover}` fill, 1px lift. Active: `{colors.action-pressed}`, no lift. Focus-visible: 2px `{colors.turquoise}` ring at 2px offset. Disabled: `{colors.surface-card}` fill, `{colors.ink-subtle}` label, no lift, `cursor: not-allowed`.
 - Loading: label replaced by a 16px spinner in `{colors.on-action}`, width locked to the pre-loading size so the button does not jump.
 - One `button-action` per view. A second red button on the same screen splits the decision.
 
-**`button-secondary`** — "اعرف أكتر" / "Learn more" beside the main action on white.
+**`button-secondary`**: "اعرف أكتر" / "Learn more" beside the main action on white.
 - `{colors.canvas}` fill, `{colors.primary}` label in `{typography.body}`, 1px `{colors.primary}` border, `{rounded.sm}`, padding 14px 28px, 48px tall.
 - Hover: `{colors.surface-card}` fill. Focus-visible: `{colors.turquoise}` ring. Disabled: `{colors.hairline}` border, `{colors.ink-subtle}` label.
 
-**`button-secondary-on-navy`** — the quieter action inside a navy band.
+**`button-secondary-on-navy`**: the quieter action inside a navy band.
 - Transparent fill, `{colors.on-primary}` label, 1px `{colors.ink-on-navy-muted}` border, `{rounded.sm}`, 48px tall.
 - Hover: `rgba(255, 255, 255, 0.08)` fill and a white border.
 
-**`button-whatsapp`** — the "كلمني على واتساب" / "Message me on WhatsApp" action in the header, the closing band and every app's About screen.
+**`button-whatsapp`**: the "كلمني على واتساب" / "Message me on WhatsApp" action in the header, the closing band and every app's About screen.
 - `{colors.primary}` fill, white label, the official WhatsApp glyph at 20px in its own green, `{rounded.sm}`, 48px tall. On a navy band, use `{colors.canvas}` fill with `{colors.primary}` label instead.
 - The glyph keeps WhatsApp's real colours. Do not recolour it white, and do not substitute a generic chat bubble.
 - The link carries the source so he can see where the lead came from (`?text=` prefilled with the page or product name). Use the number he gave for this: +201012025650.
 
-**`button-icon`** — carousel arrows, the language toggle, the menu button.
+**`button-icon`**: carousel arrows, the language toggle, the menu button.
 - 44px square, `{colors.canvas}` fill, `{colors.primary}` glyph, 1px `{colors.hairline}` border, `{rounded.full}`. On navy, transparent fill with `{colors.ink-on-navy-muted}` glyph and a `{colors.hairline-on-navy}` border.
 
 ### Cards & Containers
 
-**`service-card`** — the six service tiles ("تطوير SaaS", "أتمتة AI", "تدريب LLM", "واتساب بوت", "الاستشارات", "تحليل المنافسين").
+**`service-card`**: the six service tiles ("تطوير SaaS", "أتمتة AI", "تدريب LLM", "واتساب بوت", "الاستشارات", "تحليل المنافسين").
 - `{colors.canvas}` fill, 1px `{colors.hairline}` border, `{rounded.md}`, 28px padding.
 - A 24px line icon in `{colors.primary}` with one `{colors.gold}` stroke detail, a `{typography.h3}` title, a `{typography.body-sm}` description in `{colors.ink-muted}`, and a text link "التفاصيل" in `{colors.primary}` with a 1px gold underline.
 - Hover: border becomes `{colors.hairline-strong}`, card rises 2px, the icon's gold stroke grows to 2px. No colour fill on hover, and no red.
 
-**`product-card`** — a product or plan with a price ("$299").
+**`product-card`**: a product or plan with a price ("$299").
 - `{colors.canvas}` fill, 1px `{colors.hairline}`, `{rounded.md}`, 24px padding. Title in `{typography.h3}`, three benefit rows in `{typography.body-sm}` with a turquoise 4px dot as the bullet, `{typography.price}` in `{colors.ink}` at the bottom, then `button-action`.
 - An offer variant puts a `{colors.action}` `offer-badge` at the top-left (top-right in RTL), shows the old price in `{typography.body-sm}` struck through in `{colors.ink-subtle}`, and the new price in `{colors.action}`.
 - A featured variant gets a 3px `{colors.gold}` top edge and a "الأكثر طلباً" pill outlined in `{colors.gold}` with `{colors.ink}` text.
 
-**`photo-hero`** — the signature opening of the home page and of any campaign page.
+**`photo-hero`**: the signature opening of the home page and of any campaign page.
 - Full-bleed `{colors.surface-band}` band, optional navy gradient and a low-opacity turquoise glow. His photo on one side, unaltered, cut out cleanly. Content column on the other: `{typography.display}` headline in white, `{typography.lead}` subline in `{colors.ink-on-navy-muted}`, then `button-action` and `button-secondary-on-navy` 12px apart.
 - Text never crosses into the photo's area. On mobile the photo moves below the text and is cropped at the waist, not the face.
 
-**`name-band`** — the navy strip that carries his name, used on the About page, in app About screens and on closing creatives.
+**`name-band`**: the navy strip that carries his name, used on the About page, in app About screens and on closing creatives.
 - `{colors.surface-band}` fill, `{rounded.none}`, 32px 40px padding. "Ahmed Elsayed Mohamed" in `{typography.name-band}` white with "Elsayed" in `{colors.action}`, and the lines below ("SaaS Developer | AI Automation") in `{typography.body-sm}` `{colors.ink-on-navy-muted}`, all left-aligned to the same edge (right-aligned in RTL).
 - The name is never set on a faded, busy or photographic background. It goes on the solid band.
 
-**`tools-strip`** — the "Tools & platforms" section, his most-requested component.
+**`tools-strip`**: the "Tools & platforms" section, his most-requested component.
 - `{colors.surface-card}` fill, 1px `{colors.hairline}` top and bottom, 24px vertical padding, full-bleed. A single marquee row of official logos (Make, n8n, SendPulse, Meta, TikTok, WhatsApp, AWS, DigitalOcean, Oracle, Zid, Binance and the rest he uses), each at 24 to 32px height with its real colours and a `{typography.caption}` label underneath.
 - Logos are official artwork in natural colours: never all-white, never a monochrome variant, never an invented glyph, never a letter in a circle standing in for a brand. If a logo cannot be identified with certainty, leave it out rather than approximate it.
 - One strip for all platforms. Do not scatter platform logos through the page as decoration.
 - Pause the marquee on hover and on focus, and freeze it under `prefers-reduced-motion`.
 
-**`about-card`** — the About panel in every app he ships and on the site's About page.
+**`about-card`**: the About panel in every app he ships and on the site's About page.
 - `{colors.canvas}` fill, `{rounded.lg}`, 32px padding. His photo in an oval (`{rounded.full}`) 96 to 120px above his name in `{typography.h3}`, the credit line "Developed by Ahmed El Sayed" in `{typography.body-sm}` `{colors.ink-muted}`, then a row of 20px official social icons (LinkedIn, Facebook, Instagram, Threads, TikTok, YouTube, Telegram, X, WhatsApp) and his WhatsApp number beside them in `{typography.body-sm}`.
 - Show an icon only for an account whose URL is confirmed. Never guess a handle, never link a dead profile.
 
-**`developer-credit`** — the strip at the bottom of every app and desktop program.
+**`developer-credit`**: the strip at the bottom of every app and desktop program.
 - `{colors.surface-band}` fill, `{typography.caption}` in `{colors.ink-on-navy-muted}`: program name, "Developed by Ahmed El Sayed", exact version, last-update date, and the language toggle. A `button-whatsapp` at 36px height sits at the end.
 
-**`offer-banner`** — the promo strip under the header ("خصم 40% على أول طلب").
+**`offer-banner`**: the promo strip under the header ("خصم 40% على أول طلب").
 - `{colors.surface-band}` fill, `{typography.body-sm}` white, the percentage in `{colors.gold}`, a small `button-action` at 36px height on the inline end. Dismissible, and it must not push the header off-screen on mobile.
 
 ### Inputs & Forms
 
-**`input`** — name, email, WhatsApp number, company, message.
+**`input`**: name, email, WhatsApp number, company, message.
 - `{colors.canvas}` fill, 1px `{colors.hairline}` border, `{rounded.sm}`, 48px tall, 14px inline padding, `{typography.body}` text in `{colors.ink}`, placeholder in `{colors.ink-subtle}`, label above in `{typography.body-sm}` `{colors.ink-muted}`.
 - Focus: 1px `{colors.primary}` border plus a 2px `{colors.turquoise}` ring at 2px offset. Turquoise is the focus colour in this system; red is never a focus colour.
 - Error: 1px `{colors.action}` border, helper text in `{colors.action}` `{typography.caption}`, `aria-invalid` set. Do not shake the field.
@@ -395,31 +395,31 @@ Space is what makes navy feel premium rather than heavy. A navy band is followed
 
 **`select`** and **`textarea`** follow the same tokens. The textarea is 140px tall with a 1.6 line height, and its chevron or resize handle flips side in RTL.
 
-**`phone-input`** — the WhatsApp number field, the most important field on any form.
+**`phone-input`**: the WhatsApp number field, the most important field on any form.
 - A fixed `+20` prefix in `{colors.ink-muted}` with `dir="ltr"` on the number itself, `{typography.body}`, 48px tall, `inputmode="tel"`. The number must stay LTR and Western digits even on the Arabic page.
 
-**`language-toggle`** — "AR | EN" in the header.
+**`language-toggle`**: "AR | EN" in the header.
 - Two `{rounded.full}` chips, 36px tall, the active one filled `{colors.primary}` with white text, the inactive one transparent with `{colors.ink-muted}`. Switching preserves the page and scroll position.
 
 ### Navigation
 
-**`nav-bar`** — the sticky header on every page.
+**`nav-bar`**: the sticky header on every page.
 - `{colors.canvas}` fill, 1px `{colors.hairline}` bottom border, 72px tall, content in the 1200px column. His name or monogram on the inline start in `{typography.h4}` `{colors.ink}`, links in `{typography.body}` `{colors.ink-muted}`, the active link in `{colors.ink}` with a 2px `{colors.gold}` underline.
 - `language-toggle`, `button-whatsapp` at 40px height, and the one `button-action` for the page's main offer sit at the inline end.
 - On scroll past the hero the bar stays white and gains the level-3 shadow. It never turns navy.
 
-**`footer`** — the closing band.
+**`footer`**: the closing band.
 - `{colors.surface-band}` fill, `{colors.ink-on-navy-muted}` text in `{typography.body-sm}`. Three or four columns of links separated by `{colors.hairline-on-navy}` rules, `{colors.on-primary}` column titles in `{typography.label}`, the official social icons, the WhatsApp number in Western digits with `dir="ltr"`, and a final line with the developer credit and the copyright.
 
 ### Signature Components
 
-**`stat-row`** — three or four numbers with labels under the hero.
+**`stat-row`**: three or four numbers with labels under the hero.
 - Numbers in `{typography.h2}` `{colors.ink}`, labels in `{typography.caption}` `{colors.ink-muted}`, separated by 1px `{colors.hairline}` vertical rules. Only real numbers. Never a fabricated client count, conversion rate or year count.
 
-**`bridge-panel`** — the composition he asked for repeatedly: one object crosses from the upper scene into the lower one and carries the message.
+**`bridge-panel`**: the composition he asked for repeatedly: one object crosses from the upper scene into the lower one and carries the message.
 - Two stacked bands (navy above, white or `{colors.surface-card}` below) with a single photographed object crossing the seam. The object is a real photo, and it carries the point of the section, not decoration. Use it once per page at most.
 
-**`quote-card`** — a client sentence, when a real one exists.
+**`quote-card`**: a client sentence, when a real one exists.
 - `{colors.surface-card}` fill, `{rounded.md}`, 28px padding, `{typography.body-lg}` in `{colors.ink}`, the name and role in `{typography.caption}` `{colors.ink-muted}`, a 2px `{colors.gold}` left border (right border in RTL). Real names only.
 
 ## Do's and Don'ts
