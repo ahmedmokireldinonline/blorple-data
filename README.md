@@ -10,6 +10,7 @@ Nothing sensitive belongs in here: no API keys, no passwords, no client contact 
 | --- | --- | --- |
 | `personas/` | Character Card V2 JSON | Who the assistant is when it talks to him: the profile as a system prompt, plus a greeting. |
 | `skills/` | one folder per skill with `SKILL.md` | Things he does repeatedly, as instructions the chat runs from a slash command. |
+| `knowledge/skill-index.md` | Markdown | Which skill in the 500-skill library covers which part of the work: the eight domains (Windows and Android apps, web, data and scraping, automation and WhatsApp, design and copy, sales and business, funding, education and LLM) mapped to skill paths. Reference for pointing at the right file instead of explaining from memory. |
 | `knowledge/` | Markdown or CSV | Documents the chat answers from: services, prices, FAQ, offers. Imported into a Blorple project, where retrieval is scoped to that project's files. |
 | `prompts/` | plain text | Prompt templates with `{parameter}` placeholders, pasted into the composer's templates. |
 | `brand/` | Markdown and JSON | His colours, typeface and usage rules. Reference material, not a Blorple import type. |

@@ -27,3 +27,7 @@ Draft a reply to a client message. Everything needed is in this file and in the 
 - Promise something Ahmed has not agreed to.
 - Mix one brand's prices or offers into another brand's conversation.
 - Send anything. The draft goes to Ahmed; he sends it.
+
+## Where the depth is
+
+If the reply needs depth on a topic (pricing, an offer, qualifying a client, a renewal), take the path from `knowledge/skill-index.md` and read that skill before drafting. The index maps the eight work domains to the skill files. The project documents still decide every fact and price; the skills only supply the method.
